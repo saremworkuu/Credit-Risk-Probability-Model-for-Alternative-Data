@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+.venv/
+venv/
+
+# Data
+data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Mac
+.DS_Store
