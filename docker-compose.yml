@@ -1,8 +1,16 @@
 version: "3.8"
+
 services:
-  web:
-    build: .
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: credit-risk-api
     ports:
       - "8000:8000"
+    environment:
+      MODEL_URI: models:/CreditRisk_RandomForest/1
     volumes:
       - ./src:/app/src
+      - ./mlruns:/app/mlruns
+    restart: unless-stopped
